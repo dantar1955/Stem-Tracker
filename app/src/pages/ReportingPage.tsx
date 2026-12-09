@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../lib/supabaseClient'
 import { formatCurrency, formatDate } from '../lib/format'
+import { OrdersByMonthReport } from '../components/OrdersByMonthReport'
 
 interface BuildsRollupRow {
   production_year: number
@@ -48,12 +49,15 @@ export function ReportingPage() {
 
   return (
     <div className="space-y-8">
-      <h2 className="text-lg font-semibold text-slate-900">Reporting — all years</h2>
+      <h2 className="text-lg font-semibold text-slate-900">Reporting</h2>
+
+      <OrdersByMonthReport />
+
       {error && <p className="text-sm text-red-600">{error}</p>}
 
       <section>
         <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-500">
-          Labs &amp; teacher stations built per month
+          Labs &amp; teacher stations built per month (all years)
         </h3>
         <div className="mt-2 overflow-x-auto rounded-lg border border-slate-200 bg-white">
           <table className="min-w-full divide-y divide-slate-200 text-sm">
@@ -90,7 +94,7 @@ export function ReportingPage() {
       </section>
 
       <section>
-        <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-500">Revenue by bill month</h3>
+        <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-500">Revenue by bill month (all years)</h3>
         <div className="mt-2 overflow-x-auto rounded-lg border border-slate-200 bg-white">
           <table className="min-w-full divide-y divide-slate-200 text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-500">

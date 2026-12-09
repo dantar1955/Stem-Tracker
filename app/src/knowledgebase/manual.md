@@ -166,7 +166,22 @@ Device purchase orders: device PO, school, devices, carrier, tracking numbers, s
 
 ## 10. Reporting
 
-Revenue by bill month across all years: shipped, billed, paid and total. Read-only.
+### Orders by month: labs and teacher stations
+
+Lists the year's orders grouped by month, with a **subtotal row for each month**: number of orders, labs, teacher stations, labs + TS, and revenue. A **grand total** row closes the report.
+
+- **Production year:** which year's orders to include.
+- **Group months by:** **Ship date** (matches the monthly lab counts on the old sheet), **Bill month**, or **Order date** (from NetSuite). Orders without that date are grouped at the end, for example "No ship date yet".
+- **Include non-lab orders:** adds SnappyXO and other non-lab orders.
+- **Subtotals only / Expand all:** hide or show the individual orders. Click a month's row to show or hide just that month.
+- **Export to Excel:** the same report, with bold subtotal rows and a grand total.
+- **Print:** prints the report.
+
+Each order counts once; repeat listings of the same order from the spreadsheet are left out.
+
+### Other reports
+
+Builds completed per month, and revenue by bill month across all years (shipped, billed, paid and total). All reports are read-only.
 
 ## 11. NetSuite sync
 
